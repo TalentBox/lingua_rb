@@ -12,3 +12,4 @@ crate-type = ["cdylib"]
 [dependencies]
 magnus = { version = "0.8.2" }
 lingua = "1.8.0"
+rb-sys = { version = "0.9.130", default-features = false, features = ["stable-api-compiled-fallback"] }
